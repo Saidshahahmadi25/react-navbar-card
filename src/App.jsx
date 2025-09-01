@@ -9,6 +9,12 @@ export default function App() {
 
       <img src={card} alt="" />
       <img src={apple} alt="" />
+
+      <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae
+        illum asperiores suscipit alias harum quasi id facilis dolores nam velit
+        ad ipsa voluptatum, dolore temporibus hic earum magnam iste quia!
+      </p>
     </div>
   );
 }
